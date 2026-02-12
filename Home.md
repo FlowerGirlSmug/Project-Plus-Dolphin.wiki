@@ -1,3 +1,3 @@
 Welcome to the Project-Plus-Dolphin wiki!
 
-This is still a work in progress!
+For more information on Project+ see it's website! https://projectplusgame.com/
